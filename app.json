@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Sri Ayyappa Puja",
+    "slug": "sri-ayyappa-puja",
+    "scheme": "ayyappapuja",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#FFF8E7",
+    "android": {
+      "package": "com.sriayyappa.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#B8400A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-asset",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 200, "backgroundColor": "#FFF3D6", "dark": { "backgroundColor": "#2A0F0A" } }]
+    ]
+  }
+}
